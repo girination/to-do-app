@@ -1,0 +1,136 @@
+.App {
+  max-width: 500px;
+  margin: 3rem auto;
+  padding: 1.5rem 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  background: #0d1117; /* Very dark blue-black */
+  color: #cdd9e5; /* Soft light blue-gray text */
+  border-radius: 12px;
+  box-shadow: 0 0 15px 2px #1f6feb88; /* subtle neon glow */
+  user-select: none;
+}
+
+.todo-input {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 12px 16px;
+  font-size: 1.1rem;
+  border: 2px solid #1f6feb;
+  border-radius: 8px;
+  background: #161b22;
+  color: #cdd9e5;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #58a6ff;
+  box-shadow: 0 0 8px 2px #58a6ffaa;
+}
+
+button {
+  padding: 12px 18px;
+  font-size: 1.05rem;
+  border: none;
+  border-radius: 8px;
+  background: #238636; /* neon green */
+  color: #e6fffa;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 0 8px #238636cc;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  user-select: none;
+}
+
+button:hover {
+  background: #2ea043;
+  box-shadow: 0 0 12px #2ea043dd;
+}
+
+button:active {
+  background: #196b28;
+  box-shadow: 0 0 6px #196b2888;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #161b22;
+  padding: 14px 18px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1.5px solid transparent;
+  box-shadow: 0 0 10px #1f6feb55;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+  cursor: pointer;
+}
+
+.todo-list li:hover {
+  border-color: #58a6ff;
+  box-shadow: 0 0 20px #58a6ffbb;
+  background: #21262d;
+}
+
+.todo-list li.done span {
+  text-decoration: line-through;
+  color: #8b949e;
+  opacity: 0.7;
+}
+
+.todo-list li span {
+  flex-grow: 1;
+  text-align: left;
+  font-weight: 500;
+  font-size: 1.1rem;
+  user-select: text;
+}
+
+.actions button {
+  margin-left: 8px;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  background: #1f6feb; /* neon blue */
+  color: #e6f0ff;
+  border-radius: 6px;
+  box-shadow: 0 0 6px #1f6febcc;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.actions button:hover {
+  background: #3ea6ff;
+  box-shadow: 0 0 10px #3ea6ffdd;
+}
+
+.actions button:active {
+  background: #1667d9;
+  box-shadow: 0 0 5px #1667d988;
+}
+
+.delete-btn {
+  background: #ff375f; /* neon red */
+  box-shadow: 0 0 8px #ff375fcc;
+}
+
+.delete-btn:hover {
+  background: #ff4c7a;
+  box-shadow: 0 0 14px #ff4c7add;
+}
+
+.delete-btn:active {
+  background: #b72947;
+  box-shadow: 0 0 6px #b7294788;
+}
