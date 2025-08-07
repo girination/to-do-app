@@ -6,7 +6,7 @@ import '@testing-library/jest-dom';
 
 import { jest } from '@jest/globals';
 
-// Mock axios with proper implementation - don't reference jest inside the factory
+// Mock axios 
 jest.mock('axios', () => ({
   __esModule: true,
   default: {
@@ -17,7 +17,7 @@ jest.mock('axios', () => ({
 
 import axios from 'axios';
 
-// Create jest functions after the mock
+//jest functions after the mock
 const mockGet = jest.fn(() => Promise.resolve({ data: [] }));
 const mockPost = jest.fn(() => Promise.resolve({ data: {} }));
 
